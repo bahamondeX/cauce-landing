@@ -1,0 +1,11 @@
+# Cauce
+
+> Open-source Rust reverse proxy with versioned YAML configuration.
+
+- [Landing (Spanish)](https://cauce.oscarbahamonde.com/)
+- [Landing (English)](https://cauce.oscarbahamonde.com/en)
+- [Source and documentation](https://github.com/bahamondeX/cauce)
+- [Container image](https://hub.docker.com/r/obahamondev/cauce/tags)
+- [Published benchmark methodology](https://medium.com/@obahamonde/el-future-de-11-kb-que-encontramos-al-medir-cauce-contra-nginx-177810c52110)
+
+Benchmarks are scoped to Colima Linux ARM64 and the 3716051 lab candidate. Total drained RSS favored NGINX in both populations. Full NGINX compatibility is a goal, not a release claim.

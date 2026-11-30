@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cauce.oscarbahamonde.com/sitemap.xml
